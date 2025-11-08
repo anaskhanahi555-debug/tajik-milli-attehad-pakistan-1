@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tajik Milli Attehad Pakistan | Founded by Anees Khan Tajik</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Official website of Tajik Milli Attehad Pakistan, founded by Anees Khan Tajik. Promoting Tajik unity, culture, peace, and brotherhood across Pakistan." />
+  <meta name="keywords" content="Tajik Milli Attehad, Anees Khan Tajik, Tajik community, Tajik culture, Pakistan Tajiks, unity, peace" />
+  <meta name="author" content="Anees Khan Tajik" />
+  <link rel="icon" href="2f36fd3a-7a84-4139-8d3e-b30cee90818d.png" type="image/png" />
+
+  <style>
+    :root{
+      --gold:#e0b84d; --green:#0b6623; --dark:#0a0a0a; --light:#f8f8f8;
+      --maxw:1100px;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Inter, Poppins, system-ui, Arial, "Segoe UI";
+      background:linear-gradient(135deg,var(--green),#158a44);
+      color:var(--light);transition:background .45s,color .45s;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    body.dark{
+      background:linear-gradient(180deg,#071017,#050506);
+      color:var(--gold);
+    }
+
+    /* Header */
+    header{padding:28px 16px;text-align:center;background:linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.06));border-bottom:2px solid rgba(224,184,77,0.14)}
+    .flags{display:flex;gap:18px;justify-content:center;margin-bottom:12px}
+    .flags img{width:96px;border-radius:6px;animation:wave 2.4s ease-in-out infinite}
+    @keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(1.8deg)}}
+    .logo{width:180px;margin:10px auto;display:block;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.35);animation:float 3.2s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    h1{color:var(--gold);font-size:2.3rem;letter-spacing:2px;margin:10px 0;text-shadow:0 0 18px rgba(224,184,77,0.18)}
+    .founder{color:var(--light);font-weight:700;text-shadow:0 0 8px rgba(224,184,77,0.12)}
+
+    .container{max-width:var(--maxw);margin:28px auto;padding:0 16px}
+
+    /* Sections */
+    section{background:var(--glass);border-radius:12px;padding:24px;margin-bottom:20px;border:1px solid rgba(255,255,255,0.04)}
+    h2{color:var(--gold);display:inline-block;padding-bottom:6px;border-bottom:2px solid var(--gold);margin-bottom:16px}
+    p{line-height:1.8;color:inherit;margin:0 0 12px 0}
+    iframe{width:100%;height:420px;border-radius:12px;border:2px solid rgba(224,184,77,0.9)}
+
+    /* Gallery & Leaders */
+    .gallery{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+    .gallery img,.leaders img{width:260px;height:170px;object-fit:cover;border-radius:10px;border:3px solid rgba(224,184,77,0.95);transition:transform .25s,box-shadow .25s}
+    .gallery img:hover,.leaders img:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,0.35)}
+    .leaders{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start}
+    .leader-card{width:280px;background:linear-gradient(180deg, rgba(0,0,0,0.04), rgba(255,255,255,0.01));padding:12px;border-radius:10px;text-align:center}
+    .caption{margin-top:8px;font-size:0.95rem;color:var(--light);font-weight:700}
+    .caption small{display:block;font-weight:500;color:rgba(255,255,255,0.85);font-size:0.86rem;margin-top:8px;color:rgba(255,255,255,0.75)}
+
+    /* Utility */
+    .mode-toggle{position:fixed;top:14px;right:14px;background:var(--gold);color:#08110a;padding:10px 14px;border-radius:999px;cursor:pointer;font-weight:800;box-shadow:0 12px 30px rgba(0,0,0,0.3);z-index:60}
+    footer{padding:18px;text-align:center;color:var(--gold);border-top:2px solid rgba(224,184,77,0.12);background:linear-gradient(180deg, rgba(0,0,0,0.02), transparent);margin-top:26px}
+    footer span{color:var(--light);font-weight:800;text-shadow:0 0 6px rgba(224,184,77,0.18)}
+    .note{font-size:0.92rem;color:rgba(255,255,255,0.86);margin-top:12px}
+
+    @media (max-width:920px){
+      .gallery img,.leaders img{width:100%;height:auto}
+      iframe{height:260px}
+      h1{font-size:1.8rem}
+    }
+  </style>
+</head>
+<body>
+  <button class="mode-toggle" onclick="toggleMode()" aria-label="Toggle light and dark mode">🌗 Mode</button>
+
+  <header>
+    <div class="flags" aria-hidden="true">
+      <img src="https://flagcdn.com/w320/pk.png" alt="Pakistan flag">
+      <img src="https://flagcdn.com/w320/tj.png" alt="Tajikistan flag">
+    </div>
+
+    <!-- Logo (place this file with exact name in same folder) -->
+    <img src="2f36fd3a-7a84-4139-8d3e-b30cee90818d.png" alt="Tajik Milli Logo" class="logo">
+
+    <h1>TAJIK MILLI ATTEHAD PAKISTAN</h1>
+    <div class="founder">Founded by <span>ANEES KHAN TAJIK</span></div>
+  </header>
+
+  <main class="container">
+    <!-- Anthem -->
+    <section aria-labelledby="anthem-heading">
+      <h2 id="anthem-heading">🎶 National Tarana</h2>
+      <iframe src="https://www.youtube.com/embed/ydmRPD7Byxk" title="National Anthem" allowfullscreen></iframe>
+    </section>
+
+    <!-- About -->
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">📜 About Us</h2>
+      <p>
+        Tajik Milli Attehad Pakistan is a community-led cultural and social initiative founded to unite Tajiks living in Pakistan,
+        preserve our language and traditions, and empower future generations. We organize cultural festivals, educational programs,
+        and social services to strengthen bonds between Tajik and Pakistani communities while promoting mutual respect and progress.
+      </p>
+    </section>
+
+    <!-- Activities -->
+    <section aria-labelledby="activities-heading">
+      <h2 id="activities-heading">🎯 Our Activities</h2>
+      <p>
+        Our activities include youth leadership workshops, language and cultural classes, community welfare drives, and events that celebrate
+        Tajik music, poetry, and craftsmanship. We believe in inclusive programs that engage families, youth and elders alike — building
+        a living bridge between heritage and modern opportunity.
+      </p>
+    </section>
+
+    <!-- Leaders -->
+    <section aria-labelledby="leaders-heading">
+      <h2 id="leaders-heading">🦅 Leaders & Historical Figures</h2>
+      <div class="leaders">
+        <div class="leader-card">
+          <img src="leader1.jpg" alt="Leader 1">
+          <div class="caption">
+            <div>User-provided caption</div>
+            <small>commander ahmed shah masood tajik (caption provided by user)</small>
+          </div>
+        </div>
+
+        <div class="leader-card">
+          <img src="leader2.jpg" alt="Leader 2">
+          <div class="caption">
+            <div>User-provided caption</div>
+            <small>cheif of tajik sardar munir ahmed khan tajik (caption provided by user)</small>
+          </div>
+        </div>
+
+        <div class="leader-card">
+          <img src="leader3.jpg" alt="Leader 3">
+          <div class="caption">
+            <div>User-provided caption</div>
+            <small>commander ahmed masood tajik (caption provided by user)</small>
+          </div>
+        </div>
+      </div>
+
+      <p class="note"><em>Note:</em> Captions above were provided by the user. The assistant cannot independently verify or assert the identity of people in images.</p>
+    </section>
+
+    <!-- Gallery -->
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">📸 Gallery</h2>
+      <div class="gallery" role="list">
+        <img src="image1.jpg" alt="Gallery image 1" role="listitem">
+        <img src="image2.jpg" alt="Gallery image 2" role="listitem">
+        <img src="image3.jpg" alt="Gallery image 3" role="listitem">
+      </div>
+    </section>
+
+    <!-- Legacy & History (detailed english) -->
+    <section aria-labelledby="history-heading">
+      <h2 id="history-heading">🏛️ Legacy and History of the Tajik Nation</h2>
+
+      <p>
+        The Tajik people belong to a living tradition that stretches back through centuries of Persianate civilization and the many
+        cultures of Central Asia. Rooted in classical Persian language and literature, Tajik communities have been custodians of poetry,
+        scholarship and artistic expression. The heritage of the Tajik nation includes luminous contributions to philosophy, science,
+        architecture and the lyrical arts — a tradition that values learning, hospitality, and moral courage.
+      </p>
+
+      <p>
+        Historically, Tajiks inhabited a crossroads of empires and trade routes where ideas, languages and goods flowed freely.
+        Through these channels, Tajik poets and scholars influenced a wide region: their verse and prose became a common cultural currency
+        across cities and courts. Figures of letters and learning from the wider Persianate world — whose language and customs resonate
+        strongly with Tajik culture — helped seed institutions and libraries that preserved knowledge for generations.
+      </p>
+
+      <p>
+        The Tajik language — an eastern variety of Persian — bears the imprint of centuries of intellectual exchange. Poets and storytellers
+        shaped the moral imagination and aesthetic sensibility of the people: the voice of Rumi, Rudaki, and later poets echoes in Tajik song,
+        oral history, and the domestic rituals of hospitality and family celebration. Music, ornamental arts, and textile craftsmanship
+        (including carpet weaving and embroidery) are a testament to the community’s refined artistic vocabulary and sense of beauty.
+      </p>
+
+      <p>
+        Over time, waves of migration and political change dispersed Tajik communities across the region. Some moved south and west, while many
+        remained in the fertile highlands and river valleys of Central Asia. Wherever they settled, Tajiks maintained a strong sense of
+        identity anchored in language, family ties, and cultural practice. Their social life is structured around intergenerational solidarity,
+        kinship obligations and an ethic of mutual help — values that have kept communities resilient in times of change.
+      </p>
+
+      <p>
+        Tajik presence in South Asia, including Pakistan, is part of this broader mosaic. Tajik migrants and their descendants brought with them
+        songs, poems, culinary flavors, and artisanal crafts. In Pakistan, Tajiks adapted to local life while preserving their memory-forms:
+        the music, seasonal celebrations, and storytelling that link the present to older traditions. These communities often act as cultural
+        bridges — preserving heritage while participating in the civic and economic life of their adopted homes.
+      </p>
+
+      <p>
+        The modern mission of organizations like Tajik Milli Attehad Pakistan is to renew and transmit this heritage in ways that empower future
+        generations. This means providing language classes, cultural workshops, mentorship for youth, and platforms for art and performance.
+        Education and community service are central: when young people learn their language and history, they inherit not only memory but also
+        the confidence to contribute meaningfully to broader society.
+      </p>
+
+      <p>
+        Above all, the Tajik legacy values the dignity of human relationships — hospitality, learning, and moral responsibility. In a world that
+        often prizes speed over depth, this inheritance reminds us that culture is a patient work: built in households, taught in small circles,
+        celebrated at festivals, and handed down in stories and songs. Tajik Milli Attehad Pakistan seeks to honor that legacy while opening
+        new doors for collaboration with Pakistani brothers and sisters — so that shared prosperity, mutual respect, and creative exchange
+        can define the future.
+      </p>
+
+      <p>
+        Our aim is not only preservation but also renewal: to adapt ancient wisdom to modern challenges, to teach critical skills alongside cultural
+        pride, and to make sure that every member — whether born here or arrived through migration — finds a place of dignity and purpose.
+        That is the living legacy of the Tajik nation: a commitment to learning, to beauty expressed through craft and word, and to a humane public life.
+      </p>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tajik Milli Attehad Pakistan | Designed with ❤️ by <span>ANEES KHAN TAJIK</span></p>
+  </footer>
+
+  <script>
+    function toggleMode(){ document.body.classList.toggle('dark'); }
+  </script>
+</body>
+</html>
